@@ -22,31 +22,31 @@ interface SeedIngredient {
 // Base nutrition and IDR prices per base serving (Appendix A of SakuGizi UI Documentation + national commodity averages from Data/*.xlsx)
 const ingredients: SeedIngredient[] = [
   // Raw ingredients from SakuGizi UI Appendix A
-  { name: 'Beras putih', price: 1645, calorie: 360, carbs: 79, protein: 7, fat: 1, grams: 100, milliliters: 0, imagePath: 'rice' },
-  { name: 'Dada ayam', price: 5500, calorie: 165, carbs: 0, protein: 31, fat: 4, grams: 100, milliliters: 0, imagePath: 'chicken' },
-  { name: 'Telur ayam', price: 3270, calorie: 143, carbs: 1, protein: 13, fat: 10, grams: 100, milliliters: 0, imagePath: 'egg' },
-  { name: 'Bayam', price: 1500, calorie: 23, carbs: 4, protein: 3, fat: 0.4, grams: 100, milliliters: 0, imagePath: 'veg' },
-  { name: 'Susu UHT', price: 2200, calorie: 61, carbs: 5, protein: 3, fat: 3, grams: 0, milliliters: 100, imagePath: 'rice' },
-  { name: 'Keju cheddar', price: 10000, calorie: 403, carbs: 1, protein: 25, fat: 33, grams: 100, milliliters: 0, imagePath: 'egg' },
-  { name: 'Pisang', price: 2000, calorie: 89, carbs: 23, protein: 1.1, fat: 0.3, grams: 100, milliliters: 0, imagePath: 'banana' },
+  { name: 'Beras putih', price: 1645, calorie: 360, carbs: 79, protein: 7, fat: 1, grams: 100, milliliters: 0, imagePath: '/images/ingredient/rice.png' },
+  { name: 'Dada ayam', price: 5500, calorie: 165, carbs: 0, protein: 31, fat: 4, grams: 100, milliliters: 0, imagePath: '/images/ingredient/chicken.png' },
+  { name: 'Telur ayam', price: 3270, calorie: 143, carbs: 1, protein: 13, fat: 10, grams: 100, milliliters: 0, imagePath: '/images/ingredient/egg.png' },
+  { name: 'Bayam', price: 1500, calorie: 23, carbs: 4, protein: 3, fat: 0.4, grams: 100, milliliters: 0, imagePath: '/images/ingredient/veg.png' },
+  { name: 'Susu UHT', price: 2200, calorie: 61, carbs: 5, protein: 3, fat: 3, grams: 0, milliliters: 100, imagePath: '/images/ingredient/rice.png' },
+  { name: 'Keju cheddar', price: 10000, calorie: 403, carbs: 1, protein: 25, fat: 33, grams: 100, milliliters: 0, imagePath: '/images/ingredient/egg.png' },
+  { name: 'Pisang', price: 2000, calorie: 89, carbs: 23, protein: 1.1, fat: 0.3, grams: 100, milliliters: 0, imagePath: '/images/ingredient/banana.png' },
 
   // Prepared dishes from SakuGizi UI Appendix A (menuData / stockCatalog Makanan Jadi)
-  { name: 'Ayam Bakar Madu', price: 18000, calorie: 285, carbs: 15, protein: 27, fat: 13, grams: 150, milliliters: 0, imagePath: 'chicken' },
-  { name: 'Nasi Goreng Sayur', price: 15000, calorie: 380, carbs: 54, protein: 14, fat: 12, grams: 250, milliliters: 0, imagePath: 'meal' },
-  { name: 'Soto Ayam', price: 13500, calorie: 240, carbs: 17, protein: 25, fat: 8, grams: 300, milliliters: 0, imagePath: 'meal' },
-  { name: 'Telur Dadar', price: 5200, calorie: 150, carbs: 2, protein: 13, fat: 10, grams: 80, milliliters: 0, imagePath: 'egg' },
-  { name: 'Tumis Bayam', price: 4500, calorie: 65, carbs: 7, protein: 3, fat: 3, grams: 100, milliliters: 0, imagePath: 'veg' },
-  { name: 'Susu Rendah Lemak', price: 4400, calorie: 100, carbs: 10, protein: 8, fat: 3, grams: 0, milliliters: 200, imagePath: 'rice' },
+  { name: 'Ayam Bakar Madu', price: 18000, calorie: 285, carbs: 15, protein: 27, fat: 13, grams: 150, milliliters: 0, imagePath: '/images/ingredient/chicken.png' },
+  { name: 'Nasi Goreng Sayur', price: 15000, calorie: 380, carbs: 54, protein: 14, fat: 12, grams: 250, milliliters: 0, imagePath: '/images/ingredient/meal.png' },
+  { name: 'Soto Ayam', price: 13500, calorie: 240, carbs: 17, protein: 25, fat: 8, grams: 300, milliliters: 0, imagePath: '/images/ingredient/meal.png' },
+  { name: 'Telur Dadar', price: 5200, calorie: 150, carbs: 2, protein: 13, fat: 10, grams: 80, milliliters: 0, imagePath: '/images/ingredient/egg.png' },
+  { name: 'Tumis Bayam', price: 4500, calorie: 65, carbs: 7, protein: 3, fat: 3, grams: 100, milliliters: 0, imagePath: '/images/ingredient/veg.png' },
+  { name: 'Susu Rendah Lemak', price: 4400, calorie: 100, carbs: 10, protein: 8, fat: 3, grams: 0, milliliters: 200, imagePath: '/images/ingredient/rice.png' },
 
   // Additional commodities from ALP/ethics-afl-2/Data/*.xlsx (per 100 g or 100 ml)
-  { name: 'Daging ayam', price: 4800, calorie: 239, carbs: 0, protein: 27, fat: 14, grams: 100, milliliters: 0, imagePath: 'chicken' },
-  { name: 'Daging sapi', price: 17880, calorie: 250, carbs: 0, protein: 26, fat: 15, grams: 100, milliliters: 0, imagePath: 'chicken' },
-  { name: 'Bawang merah', price: 5720, calorie: 72, carbs: 16.8, protein: 2.5, fat: 0.1, grams: 100, milliliters: 0, imagePath: 'veg' },
-  { name: 'Bawang putih', price: 5150, calorie: 149, carbs: 33.1, protein: 6.4, fat: 0.5, grams: 100, milliliters: 0, imagePath: 'veg' },
-  { name: 'Cabai merah', price: 10550, calorie: 40, carbs: 8.8, protein: 1.9, fat: 0.4, grams: 100, milliliters: 0, imagePath: 'veg' },
-  { name: 'Cabai rawit', price: 11725, calorie: 103, carbs: 19.9, protein: 4.7, fat: 2.4, grams: 100, milliliters: 0, imagePath: 'veg' },
-  { name: 'Gula pasir', price: 1985, calorie: 387, carbs: 100, protein: 0, fat: 0, grams: 100, milliliters: 0, imagePath: 'rice' },
-  { name: 'Minyak goreng', price: 2400, calorie: 884, carbs: 0, protein: 0, fat: 100, grams: 0, milliliters: 100, imagePath: 'meal' },
+  { name: 'Daging ayam', price: 4800, calorie: 239, carbs: 0, protein: 27, fat: 14, grams: 100, milliliters: 0, imagePath: '/images/ingredient/chicken.png' },
+  { name: 'Daging sapi', price: 17880, calorie: 250, carbs: 0, protein: 26, fat: 15, grams: 100, milliliters: 0, imagePath: '/images/ingredient/chicken.png' },
+  { name: 'Bawang merah', price: 5720, calorie: 72, carbs: 16.8, protein: 2.5, fat: 0.1, grams: 100, milliliters: 0, imagePath: '/images/ingredient/veg.png' },
+  { name: 'Bawang putih', price: 5150, calorie: 149, carbs: 33.1, protein: 6.4, fat: 0.5, grams: 100, milliliters: 0, imagePath: '/images/ingredient/veg.png' },
+  { name: 'Cabai merah', price: 10550, calorie: 40, carbs: 8.8, protein: 1.9, fat: 0.4, grams: 100, milliliters: 0, imagePath: '/images/ingredient/veg.png' },
+  { name: 'Cabai rawit', price: 11725, calorie: 103, carbs: 19.9, protein: 4.7, fat: 2.4, grams: 100, milliliters: 0, imagePath: '/images/ingredient/veg.png' },
+  { name: 'Gula pasir', price: 1985, calorie: 387, carbs: 100, protein: 0, fat: 0, grams: 100, milliliters: 0, imagePath: '/images/ingredient/rice.png' },
+  { name: 'Minyak goreng', price: 2400, calorie: 884, carbs: 0, protein: 0, fat: 100, grams: 0, milliliters: 100, imagePath: '/images/ingredient/meal.png' },
 ];
 
 interface SeedRecipe {
@@ -59,7 +59,7 @@ const recipes: SeedRecipe[] = [
   // Meal Planner recipes from Appendix A.3
   {
     name: 'Nasi, bayam & telur lembut',
-    imagePath: 'egg',
+    imagePath: '/images/recipe/egg.png',
     ingredients: [
       { ingredientName: 'Beras putih', unitName: 'gram', quantity: 90 },
       { ingredientName: 'Telur ayam', unitName: 'gram', quantity: 100 },
@@ -68,7 +68,7 @@ const recipes: SeedRecipe[] = [
   },
   {
     name: 'Nasi ayam pelangi',
-    imagePath: 'meal',
+    imagePath: '/images/recipe/meal.png',
     ingredients: [
       { ingredientName: 'Beras putih', unitName: 'gram', quantity: 100 },
       { ingredientName: 'Dada ayam', unitName: 'gram', quantity: 120 },
@@ -77,7 +77,7 @@ const recipes: SeedRecipe[] = [
   },
   {
     name: 'Nasi tim ayam & keju',
-    imagePath: 'chicken',
+    imagePath: '/images/recipe/chicken.png',
     ingredients: [
       { ingredientName: 'Beras putih', unitName: 'gram', quantity: 90 },
       { ingredientName: 'Dada ayam', unitName: 'gram', quantity: 100 },
@@ -86,7 +86,7 @@ const recipes: SeedRecipe[] = [
   },
   {
     name: 'Nasi telur keju',
-    imagePath: 'egg',
+    imagePath: '/images/recipe/egg.png',
     ingredients: [
       { ingredientName: 'Beras putih', unitName: 'gram', quantity: 85 },
       { ingredientName: 'Telur ayam', unitName: 'gram', quantity: 100 },
@@ -97,32 +97,32 @@ const recipes: SeedRecipe[] = [
   // Prepared dish recipes from Appendix A.1 (menuData)
   {
     name: 'Ayam Bakar Madu',
-    imagePath: 'chicken',
+    imagePath: '/images/recipe/chicken.png',
     ingredients: [{ ingredientName: 'Ayam Bakar Madu', unitName: 'gram', quantity: 150 }],
   },
   {
     name: 'Nasi Goreng Sayur',
-    imagePath: 'meal',
+    imagePath: '/images/recipe/meal.png',
     ingredients: [{ ingredientName: 'Nasi Goreng Sayur', unitName: 'gram', quantity: 250 }],
   },
   {
     name: 'Soto Ayam',
-    imagePath: 'meal',
+    imagePath: '/images/recipe/meal.png',
     ingredients: [{ ingredientName: 'Soto Ayam', unitName: 'gram', quantity: 300 }],
   },
   {
     name: 'Telur Dadar',
-    imagePath: 'egg',
+    imagePath: '/images/recipe/egg.png',
     ingredients: [{ ingredientName: 'Telur Dadar', unitName: 'gram', quantity: 80 }],
   },
   {
     name: 'Tumis Bayam',
-    imagePath: 'veg',
+    imagePath: '/images/recipe/veg.png',
     ingredients: [{ ingredientName: 'Tumis Bayam', unitName: 'gram', quantity: 100 }],
   },
   {
     name: 'Susu Rendah Lemak',
-    imagePath: 'rice',
+    imagePath: '/images/recipe/rice.png',
     ingredients: [{ ingredientName: 'Susu Rendah Lemak', unitName: 'militer', quantity: 200 }],
   },
 ];

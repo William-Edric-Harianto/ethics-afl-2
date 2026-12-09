@@ -1,3 +1,4 @@
+import path from 'node:path';
 import cors from 'cors';
 import express, { Request, Response } from 'express';
 import swaggerUi from 'swagger-ui-express';
@@ -24,6 +25,7 @@ app.use(cors({
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'QUERY'],
 }));
 app.use(express.json());
+app.use('/images', express.static(path.resolve(__dirname, '../public/images')));
 
 app.get('/openapi.json', function openApiJson(_req: Request, res: Response) {
   res.json(openApiDocument);
