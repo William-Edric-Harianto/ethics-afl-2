@@ -3,6 +3,7 @@ import { HttpError } from '../errors/http-error';
 import { prisma } from '../prisma';
 import type { createIngredient, updateIngredient } from '../validations/ingredient.validation';
 
+
 export const ingredientService = {
   list(search?: string) {
     const trimmed = search?.trim();
